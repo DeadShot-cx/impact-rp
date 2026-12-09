@@ -73,3 +73,12 @@ We intend to distribute eligible original software components under an appropria
 ## Disclaimer
 
 IMPACT is an independent community-driven project and is not affiliated with, sponsored by, or endorsed by Rockstar Games, Take-Two Interactive, or Cfx.re.
+
+
+## Project Documentation
+
+- [Architecture overview](ARCHITECTURE.md)
+- [Development status](DEVELOPMENT_STATUS.md)
+- [Roadmap](ROADMAP.md) and [release strategy](RELEASE_STRATEGY.md)
+- [Frequently asked questions](FAQ.md)
+- [Contributing](CONTRIBUTING.md), [security](SECURITY.md), and [community conduct](CODE_OF_CONDUCT.md)
