@@ -1,17 +1,23 @@
 # Development status
 
-**Pre-release. No source code or playable release is available in this public repository.** The following reflects a review of private repository documentation and directory structure on 9 December 2026. A repository snapshot is not proof of the version deployed on a running server, nor of successful end-to-end testing.
+**Active development · pre-release**  
+This overview reflects private repository and documentation snapshots reviewed on 9 December 2026. A repository snapshot is not the same as a live server deployment; verification status is stated separately below.
 
-| Area | Evidence and status | Remaining validation |
+| Area | Development evidence | Next validation |
 | --- | --- | --- |
-| Character and appearance | Development resources for creation, clothing and character selection are present. | Integration and current in-game acceptance must be verified. |
-| Animation | An animation-menu development resource and its documentation are present, including catalog, favorites and partner interaction work. | Its documentation explicitly leaves visible in-game checks open; animated character preview is not implemented in the reviewed version. |
-| HUD, support and world | Development resources for HUD, support and world management exist. | Functionality and integration require component-specific review and current gameplay tests. |
-| Vehicles, garages and inventory | Vehicle and garage resources and an inventory development environment are present. | Fresh-install and full gameplay behavior must be verified. |
-| Shared in-game UI | A development repository describes a shared interface shell and several connected modules. | The documented fresh-server startup was not demonstrated for the initial snapshot. |
-| Portal and workspace | A separate private web repository documents user, support and admin areas, identity, integrations and a server bridge. Kanban and document-service integration are present in development. | Current deployment, document editing scope, security and end-to-end acceptance vary by feature. |
-| In-game computer / LSOS | The reviewed server snapshot contains five LSOS component directories. Internal documentation describes a modular app environment, device sessions and access control. | Component existence and documented interfaces are not proof of full in-game or end-to-end acceptance; storage and printing services depend on available providers. |
+| Character and appearance | Resources for creation, clothing and selection are present. | Current integration and in-game acceptance. |
+| Animation | A documented menu supports catalog, favorites and partner interaction work. An earlier build documents 5,145 compatible IDs including four actions. | Visible in-game checks remain open in that build; the animated own-character preview was not implemented there. |
+| HUD, support and world | Development resources exist across these areas. | Component-specific and current gameplay tests. |
+| Inventory, vehicles and garages | Resource snapshots and a shared-UI development environment exist. | Clean installation and end-to-end gameplay validation. |
+| Shared in-game UI | A development snapshot documents a common shell and participating modules. | Full integration and clean-server acceptance. |
+| Portal and workspace | A separate private web repository documents user, support and administrative areas, integrations, a game bridge, Kanban and document-service work. | Feature-level deployment, permissions and end-to-end acceptance. |
+| LSOS | Five component directories appear in the reviewed central server snapshot. Internal documentation describes app, device and permission concepts. | Current component integration and in-game acceptance. |
 
-The main server repository contains 14 named custom resource directories in the reviewed snapshot, excluding two developer probes. Directory counts do not measure completeness, independence or functionality. Other development repositories and third-party resources are not included in this number.
+## Snapshot counts
 
-Tests and reviews exist in private development, but we are not publishing a global pass count: results are tied to specific versions and environments. No current production verification is asserted here. See [roadmap](ROADMAP.md).
+- The central server snapshot contains **14 named custom resource directories**, excluding two developer probes.
+- A separate developer snapshot contains **25 named custom resource directories**. These overlap with the central snapshot and must not be added together as unique systems.
+- The central server snapshot contains **five LSOS directories**, distinct from its custom-resource directory count.
+- The animation catalog figure above belongs to a documented earlier build, not a current deployment benchmark.
+
+Directory counts do not measure feature completeness, originality or successful tests. Private repositories contain test tooling and historical test reports; results are build- and environment-specific, so no cumulative test-pass figure is asserted here. For release gates see the [roadmap](ROADMAP.md).
