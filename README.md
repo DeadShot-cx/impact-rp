@@ -2,7 +2,7 @@
 
 **Building a connected foundation for the next generation of roleplay communities.**
 
-IMPACT is an independent development project bringing game systems, in-game computing, community management and developer tooling into a coherent roleplay ecosystem. Today we build for **GTA V and FiveM**, with a long-term ambition to make eligible original components available as open-source software.
+IMPACT is an independently developed software project bringing game systems, in-game computing, community management and developer tooling into a coherent roleplay ecosystem. Our current work targets **GTA V and FiveM**. Our long-term goal is to make eligible original components available as open-source software, giving developers and community operators a reusable foundation for building their own experiences.
 
 ## Why IMPACT?
 
@@ -29,13 +29,11 @@ The portal, game resources and development tooling continue to evolve in private
 
 The public repository currently contains project documentation only. We plan an **integrated open-source beta** once the core is useful as a whole: components must be integrated, reviewed, tested and documented, with ownership and dependency licensing resolved. The first release scope and date are not yet fixed. [Release strategy](RELEASE_STRATEGY.md) · [Roadmap and acceptance criteria](ROADMAP.md)
 
-## Building for a changing landscape
+## Preparing for the next generation of roleplay
 
-GTA V roleplay has grown into an international creative and technical ecosystem. Rockstar Games' acquisition of Cfx.re reflects its importance. We are designing for adaptability and will evaluate future GTA VI roleplay platforms when their capabilities and terms are available; **GTA VI compatibility is not currently claimed**.
+GTA V roleplay has grown into an international ecosystem of players, creators, developers and communities. In 2023, [Cfx.re, the team behind FiveM and RedM, joined Rockstar Games](https://www.rockstargames.com/newswire/article/8971o8789584a4/roleplay-community-update). Rockstar later [announced its support for nopixel V](https://www.rockstargames.com/newswire/article/17857581o753k1/introducing-nopixel-v), illustrating its continued involvement in the roleplay ecosystem.
 
-## AI-assisted engineering
-
-We use a coordinated workflow with Claude models for architecture, implementation, review, testing and documentation, combined with developer oversight. The objective is maintainable software and verifiable results.
+We see substantial potential for a new generation of roleplay experiences around **GTA VI**. By building modular systems and documenting boundaries today, we aim to make the architecture easier to adapt as future development platforms emerge. This is a strategic objective: our current implementation targets GTA V and FiveM, and any GTA VI adaptation depends on available platforms, interfaces, technical feasibility and applicable terms. **GTA VI compatibility is not currently claimed.**
 
 ## Documentation
 
